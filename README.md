@@ -1,14 +1,11 @@
 <div align="center">
 
-# NAJEEB RAZA
-
-**Applied AI · Generative AI · Software Engineering**
-
-*I build AI systems that solve actual problems, not just demos.*
+<img src="./assets/banner.svg" alt="Najeeb Raza — Applied AI, Generative AI and Software Engineering" width="100%" />
 
 ![AI & Data Science](https://img.shields.io/badge/B.Tech-AI%20%26%20Data%20Science-B91C1C?style=flat-square)
 ![Graduation](https://img.shields.io/badge/Class%20of-2028-52525B?style=flat-square)
 ![Internships](https://img.shields.io/badge/Open%20to-AI%2FML%20Internships-16A34A?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/najeeb-raza-472a15276/)
 
 </div>
 
@@ -72,6 +69,6 @@ Engineering       →  clean code, DSA and practical systems
 
 **Let's build something worth using.**
 
-[Explore my repositories](https://github.com/najeebraza?tab=repositories) · [Follow my GitHub journey](https://github.com/najeebraza)
+[Explore my repositories](https://github.com/najeebraza?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/najeeb-raza-472a15276/)
 
 </div>
